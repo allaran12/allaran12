@@ -1,7 +1,7 @@
 <div align="center">
 
 # 💫 About Me:
-I'm a **Full-Stack & Mobile Developer** 💻<br>
+I'm a **Full-Stack<br>
 Currently studying **Information Systems** 🎓<br>
 Ask me about **Next.js, Laravel, React Native, & Database Architecture** 🚀
 
