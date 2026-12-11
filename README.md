@@ -1,4 +1,3 @@
-# allaran12-
 <div align="center">
   <img src="https://vercel.app👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=16" width="100%" />
 </div>
