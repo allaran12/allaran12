@@ -16,8 +16,9 @@ Ask me about **Next.js, Laravel, React Native, & Database Architecture** 🚀
 # 📊 GitHub Stats:
 
 <p align="center">
-  <img height="170" src="https://shion.dev" />
-  <img height="170" src="https://shion.dev" />
+ ![](https://github-readme-stats.shion.dev/api?username=andryy&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=andryy&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=andryy&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 </p>
 
 <p align="center">
@@ -30,7 +31,7 @@ Ask me about **Next.js, Laravel, React Native, & Database Architecture** 🚀
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 
 ### 🔝 Top Contributed Repo
-<img src="https://vercel.app" />
+![](https://github-contributor-stats.vercel.app/api?username=andryy&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
