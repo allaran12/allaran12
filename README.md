@@ -36,11 +36,7 @@ Ask me about **Next.js, Laravel, React Native, & Database Architecture** 🚀
 ---
 
 ### 🐍 Contribution Snake
-<img src="TEMPEL_LINK_RAW_ULAR_DARI_BRANCH_OUTPUT" alt="Contribution Snake" width="100%" />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
-</picture>
+<img src="https://github.com/allaran12/allaran12/raw/refs/heads/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+
 
 </div>
