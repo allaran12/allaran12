@@ -9,7 +9,7 @@
 ---
 
 ### `> whoami`
-```bash
+```json
 {
   "name": "Andry",
   "role": "Information Systems Student",
