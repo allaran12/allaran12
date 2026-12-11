@@ -1,24 +1,27 @@
 <div align="center">
-  <img src="https://vercel.app👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://vercel.app" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://demolab.com+🎓;Full-Stack+Web+%26+Mobile+Developer+💻;Building+Scalable+Apps+with+Laravel+%26+Next.js+🚀" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="Typing SVG" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
-Halo! Saya **Andry**, mahasiswa **Sistem Informasi** yang fokus pada pengembangan aplikasi web *full-stack*, aplikasi *mobile*, serta perancangan sistem dan *database*. Tertarik membangun solusi digital yang fungsional, efisien, dan *user-friendly*.
-
-- 🎓 **Education:** Information Systems Student
-- 💻 **Focus:** Full-Stack Web Development, Mobile Apps (Android), & Backend Architecture
-- 🌱 **Currently Exploring:** Modern System Architecture, RESTful APIs, & AI Integration
-- ⚡ **Fun Fact:** Suka ngulik *tech stack* baru dari web sampai *desktop/mobile*
+### `> whoami`
+```bash
+{
+  "name": "Andry",
+  "role": "Information Systems Student",
+  "focus": ["Full-Stack Web", "Mobile Android", "Backend & Database Architecture"],
+  "languages": ["PHP", "JavaScript", "Python", "Java"],
+  "location": "Indonesia"
+}
+```
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### `> ls ./tech-stack`
 
 #### **Frontend & Mobile**
 ![Next.js](https://shields.io)
@@ -28,7 +31,7 @@ Halo! Saya **Andry**, mahasiswa **Sistem Informasi** yang fokus pada pengembanga
 ![Vue.js](https://shields.io)
 ![TailwindCSS](https://shields.io)
 
-#### **Backend & Programming Languages**
+#### **Backend & Languages**
 ![Laravel](https://shields.io)
 ![PHP](https://shields.io)
 ![Python](https://shields.io)
@@ -43,13 +46,25 @@ Halo! Saya **Andry**, mahasiswa **Sistem Informasi** yang fokus pada pengembanga
 
 ---
 
-### 📊 GitHub Stats
+### `> ./run-stats.sh`
 
 <div align="center">
-  <img height="180em" src="https://vercel.app"/>
-  <img height="180em" src="https://vercel.app"/>
+  <img height="175em" src="https://vercel.app"/>
+  <img height="175em" src="https://vercel.app"/>
 </div>
 
 <div align="center">
   <img src="https://demolab.com" alt="GitHub Streak" />
+</div>
+
+---
+
+### `> ./contribution-snake.sh`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="github-snake" src="https://githubusercontent.com" />
+  </picture>
 </div>
