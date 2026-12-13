@@ -16,7 +16,7 @@ Ask me about **Next.js, Laravel, React Native, & Database Architecture** 🚀
 # 📊 GitHub Stats:
 
 <p align="center">
-<img src="https://github-readme-stats.shion.dev/api?username=allaran12&theme=radical&hide_border=false&include_all_commits=true&count_private=true" /><br/>
+<!-- <img src="https://github-readme-stats.shion.dev/api?username=allaran12&theme=radical&hide_border=false&include_all_commits=true&count_private=true" /><br/> -->
 <img src="https://streak-stats.demolab.com/?user=allaran12&theme=radical&hide_border=false" /><br/>
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=allaran12&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
 </p>
